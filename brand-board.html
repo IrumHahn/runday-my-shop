@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>브랜드 보드 | 노란 강아지 방수부츠</title>
+  <meta name="description" content="노란 강아지 방수부츠 4개 세트의 브랜드 후보 첨벙콩, 비곁, 빗발상회를 한눈에 비교하세요.">
+  <meta name="theme-color" content="#F1F0EC">
+  <link rel="icon" href="public/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="public/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="public/apple-touch-icon.png" sizes="180x180">
+  <meta property="og:title" content="브랜드 보드 | 노란 강아지 방수부츠">
+  <meta property="og:description" content="첨벙콩, 비곁, 빗발상회. 같은 노란 부츠를 담은 세 가지 브랜드를 비교하세요.">
+  <meta property="og:image" content="public/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="흰 바탕에 놓인 노란 강아지 방수부츠 4개와 상품 설명">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="브랜드 보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;family=Do+Hyeon&amp;family=Gowun+Dodum&amp;family=Noto+Sans+KR:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; background: #f1f0ec; color: #211f1d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 400 15px/1.6 "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    h1, h2, h3, p, dl, dd, figure { margin: 0; }
+    svg { display: block; }
+    .definitions { position: absolute; width: 0; height: 0; }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+    }
+    .sheet { width: min(1400px, 100%); margin: auto; padding: 56px clamp(18px, 4vw, 64px) 54px; }
+    .masthead {
+      display: flex; align-items: end; justify-content: space-between; gap: 18px;
+      padding-bottom: 23px; margin-bottom: 24px; border-bottom: 1px solid #86837a;
+    }
+    .page-label { font-size: 13px; font-weight: 700; color: #4d4a45; margin-bottom: 7px; }
+    h1 { font-size: clamp(27px, 4vw, 54px); line-height: 1.14; letter-spacing: -.065em; text-wrap: balance; }
+    .instruction { flex: none; font-size: 14px; font-weight: 600; }
+    .board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
+    .concept {
+      display: grid; grid-template-rows: subgrid; grid-row: span 11;
+      min-width: 0; overflow: hidden; isolation: isolate;
+      border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: var(--ink);
+    }
+    .pop {
+      --base: #FFDC45; --surface: #FFF0F8; --ink: #171B3B; --accent: #F85B36; --secondary: #AFE7FF;
+      --rule: #bc9eae; --radius: 6px; --display: "Black Han Sans"; --body: "Noto Sans KR"; --body-weight: 700;
+      --cta-text: var(--ink);
+    }
+    .neighbor {
+      --base: #FFF4E3; --surface: #FFE5D4; --ink: #4A2C24; --accent: #F6A58F; --secondary: #F5DA94;
+      --rule: #c6a28e; --radius: 26px; --display: "Gowun Dodum"; --body: "Noto Sans KR"; --body-weight: 400;
+      --cta-text: var(--ink);
+    }
+    .retro {
+      --base: #F5E8C9; --surface: #FFF7E7; --ink: #174C49; --accent: #A02C35; --secondary: #E5CFA5;
+      --rule: #b3ab8c; --radius: 6px; --display: "Do Hyeon"; --body: "Noto Sans KR"; --body-weight: 400;
+      --cta-text: var(--surface);
+    }
+    .concept-head {
+      min-height: 108px; display: flex; align-items: center; gap: 15px; padding: 16px 22px;
+      background: var(--base); border-bottom: 1px solid var(--rule);
+    }
+    .concept-letter { font: 400 65px/.88 var(--display), sans-serif; }
+    .concept-head h2 { font-size: clamp(17px, 1.8vw, 23px); line-height: 1.25; letter-spacing: -.045em; }
+    .pop .concept-letter { transform: rotate(-7deg); text-shadow: 3px 3px var(--accent); }
+    .neighbor .concept-letter { display: grid; place-items: center; border-radius: 50%; width: 71px; height: 71px; background: var(--accent); font-size: 48px; }
+    .retro .concept-letter { border: 4px double var(--ink); border-radius: 50%; width: 71px; height: 57px; display: grid; place-items: center; font-size: 45px; }
+    .section { padding: 15px clamp(14px, 1.65vw, 24px); }
+    .section + .section { border-top: 1px solid var(--rule); }
+    .section h3 { margin-bottom: 9px; font-size: 12px; font-weight: 700; }
+    .section > p { line-height: 1.5; overflow-wrap: anywhere; word-break: keep-all; }
+    .logo-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .logo-tile {
+      min-width: 0; min-height: 103px; padding: 8px; display: grid;
+      grid-template-rows: 1fr auto; justify-items: center; align-items: center; row-gap: 5px;
+      background: var(--base); border-radius: 5px; border: 1px solid var(--rule);
+    }
+    .logo-tile.dark { background: var(--ink); color: var(--base); border-color: var(--ink); }
+    .neighbor .logo-tile { border-radius: 18px; }
+    .logo-tile figcaption { font-size: 10px; font-weight: 600; }
+    .wordmark {
+      position: relative; isolation: isolate; display: inline-grid; place-items: center;
+      width: min(100%, 128px); aspect-ratio: 2.45; white-space: nowrap;
+      font: 400 clamp(19px, 2.15vw, 28px)/1 var(--display), "Apple SD Gothic Neo", sans-serif;
+      letter-spacing: -.045em;
+    }
+    .wordmark .outline { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+    .pop .wordmark {
+      --sticker: var(--secondary); --sticker-shadow: var(--accent); --sticker-line: var(--ink);
+      transform: rotate(-6deg); color: var(--ink); padding-bottom: 3%;
+    }
+    .pop .dark .wordmark { --sticker: var(--accent); --sticker-shadow: var(--secondary); }
+    .neighbor .wordmark { --dot: var(--accent); }
+    .neighbor .wordmark > span { translate: -9% 0; }
+    .neighbor .dark .wordmark { --dot: var(--secondary); }
+    .retro .wordmark { --stamp-ink: currentColor; --stamp-dot: var(--accent); }
+    .retro .wordmark > span { font-size: .8em; }
+    .retro .dark .wordmark { --stamp-dot: var(--secondary); }
+    .promise { font: 400 clamp(20px, 2.25vw, 31px)/1.25 var(--display), "Apple SD Gothic Neo", sans-serif; letter-spacing: -.04em; text-wrap: balance; }
+    .neighbor .promise { font-weight: 400; letter-spacing: -.065em; }
+    .swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); text-align: center; gap: 4px; }
+    .chip { display: block; height: 27px; margin-bottom: 4px; border-radius: 3px; border: 1px solid #0003; background: var(--chip); }
+    .neighbor .chip { border-radius: 20px; }
+    .swatches dt { font-size: 11px; }
+    .swatches code { display: block; font: 600 clamp(8px, .88vw, 11px)/1.5 ui-monospace, monospace; }
+    .type-list { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .type-list div { min-width: 0; }
+    .type-list div + div { border-left: 1px solid var(--rule); padding-left: 10px; }
+    .type-list dt { font-size: 11px; overflow-wrap: anywhere; }
+    .type-list dd { font-size: clamp(17px, 1.95vw, 25px); letter-spacing: -.05em; white-space: nowrap; }
+    .title-specimen { font-family: var(--display), "Apple SD Gothic Neo", sans-serif; }
+    .body-specimen, .voice dd, .phone { font-family: var(--body), "Apple SD Gothic Neo", sans-serif; font-weight: var(--body-weight); }
+    .voice { display: grid; gap: 5px; }
+    .voice div { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 6px; align-items: baseline; }
+    .voice dt { font-size: 11px; font-weight: 700; }
+    .voice dd { font-size: 13px; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+    .preview { background: var(--base); }
+    .phone {
+      position: relative; width: min(100%, 268px); margin: 4px auto 0; padding: 22px 11px 13px;
+      border: 5px solid var(--ink); border-radius: 26px; background: var(--surface);
+      color: var(--ink); text-align: center; overflow: hidden;
+    }
+    .phone::before {
+      content: ""; position: absolute; left: 50%; top: 7px; width: 35px; height: 3px;
+      border-radius: 5px; background: var(--ink); translate: -50%;
+    }
+    .phone .wordmark { width: 102px; margin: 0 auto 8px; font-size: 22px; }
+    .phone-photo { display: grid; grid-template-rows: minmax(0, 1fr); place-items: center; height: 162px; background: #fff; overflow: hidden; }
+    .phone-photo img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+    .phone-promise {
+      font: 400 23px/1.42 var(--display), "Apple SD Gothic Neo", sans-serif;
+      margin: 11px 0 8px; letter-spacing: -.055em; white-space: nowrap;
+    }
+    .purchase {
+      display: block; width: 100%; padding: 7px 3px; margin-top: 5px;
+      background: var(--accent); color: var(--cta-text); font: inherit; font-weight: 700; font-size: 13px;
+    }
+    .purchase-info { font-size: 11px; line-height: 1.4; }
+    .pop .phone { background: var(--base); border-radius: 21px; }
+    .pop .phone-photo { border: 2px solid var(--ink); box-shadow: 3px 3px var(--ink); margin: 0 3px; }
+    .pop .purchase { border: 2px solid var(--ink); box-shadow: 2px 2px var(--ink); }
+    .neighbor .phone { background: var(--base); border-radius: 30px; }
+    .neighbor .phone-photo { border-radius: 22px; }
+    .neighbor .purchase { border-radius: 30px; }
+    .retro .phone-photo { border: 4px double var(--ink); }
+    .retro .purchase { outline: 1px solid var(--accent); outline-offset: 2px; }
+    .tab-mark {
+      width: fit-content; display: flex; align-items: center; gap: 9px; padding: 5px 13px 5px 5px;
+      background: var(--base); border: 1px solid var(--rule); border-radius: 8px 8px 3px 3px;
+      font: 400 17px/1 var(--display), "Apple SD Gothic Neo", sans-serif;
+    }
+    .tab-mark svg { width: 32px; height: 32px; flex: 0 0 32px; }
+    .sample-title { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; font-weight: 700; }
+    .sample-number {
+      display: grid; place-items: center; min-width: 30px; padding: 3px;
+      background: var(--ink); color: var(--surface); border-radius: 4px;
+      font: 600 12px/1.4 ui-monospace, monospace;
+    }
+    .sample-reason { font-size: 13px; }
+    .board-note { margin-top: 16px; color: #4d4a45; font-size: 12px; }
+    @media (831px <= width <= 1000px) {
+      .phone-promise { font-size: 19px; }
+    }
+    @media (max-width: 830px) {
+      .sheet { max-width: 580px; padding-top: 29px; }
+      .masthead { flex-direction: column; align-items: start; gap: 8px; padding-bottom: 15px; margin-bottom: 16px; }
+      .board { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+      .concept { grid-row: auto; grid-template-rows: none; }
+      .concept-head { min-height: 95px; }
+      .section { padding-inline: 17px; }
+      .wordmark { font-size: 27px; }
+      .swatches code { font-size: 10px; }
+      .type-list dd { font-size: 22px; }
+    }
+    .pick-sec { display: flex; align-items: end; }
+    .pick-btn { display: block; width: 100%; padding: 16px 18px; border-radius: var(--radius); background: var(--accent); color: var(--cta-text); border: 2px solid var(--ink); font: 400 21px/1.2 var(--display), sans-serif; text-align: center; text-decoration: none; }
+    .pick-btn:hover { filter: brightness(1.06); }
+    .pick-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="pop-logo" viewBox="0 0 128 52">
+        <path d="M9 9 113 5 120 14 124 38 115 47 15 48 7 38 3 16Z" fill="var(--sticker-shadow)"/>
+        <path d="M8 7 109 3 116 11 120 34 111 42 13 44 6 35 2 14Z" fill="var(--sticker)" stroke="var(--sticker-line)" stroke-width="2.5" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="neighbor-logo" viewBox="0 0 128 52">
+        <circle cx="94" cy="25" r="4.5" fill="var(--dot)"/>
+      </symbol>
+      <symbol id="retro-logo" viewBox="0 0 128 52">
+        <ellipse cx="64" cy="26" rx="62" ry="24" fill="none" stroke="var(--stamp-ink)" stroke-width="1.8"/>
+        <ellipse cx="64" cy="26" rx="57" ry="20" fill="none" stroke="var(--stamp-ink)" stroke-width="1"/>
+        <path d="m14 26 3-2.4 3 2.4-3 2.4Zm94 0 3-2.4 3 2.4-3 2.4Z" fill="var(--stamp-dot)"/>
+      </symbol>
+      <symbol id="pop-tab" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="5" fill="#171B3B"/>
+        <path d="m7 12 16-5 4 13-16 6Z" fill="#F85B36"/>
+        <path d="m5 10 16-5 4 13-16 6Z" fill="#AFE7FF"/>
+        <path d="m15.8 8.6-4.8 7.1 4-.7-.6 5.1 4.8-7.5-3.8.7Z" fill="#171B3B"/>
+      </symbol>
+      <symbol id="neighbor-tab" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="10" fill="#F6A58F"/>
+        <circle cx="16" cy="16" r="6" fill="none" stroke="#4A2C24" stroke-width="2"/>
+        <circle cx="16" cy="16" r="2" fill="#4A2C24"/>
+      </symbol>
+      <symbol id="retro-tab" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="5" fill="#F5E8C9"/>
+        <ellipse cx="16" cy="16" rx="13" ry="10" fill="none" stroke="#174C49" stroke-width="1.4"/>
+        <ellipse cx="16" cy="16" rx="10" ry="7" fill="none" stroke="#174C49"/>
+        <path d="m16 12 4 4-4 4-4-4Z" fill="#A02C35"/>
+      </symbol>
+    </defs>
+  </svg>
+  <main class="sheet">
+    <header class="masthead">
+      <div>
+        <p class="page-label">브랜드 보드</p>
+        <h1>노란 강아지 방수부츠 <span style="white-space: nowrap">4개 세트</span></h1>
+      </div>
+      <p class="instruction">세 안 중 하나를 고르고, 맨 아래 「이 안으로 정하기」를 누르세요</p>
+    </header>
+    <div class="board">
+      <article class="concept pop" aria-labelledby="pop-title">
+        <header class="concept-head">
+          <span class="concept-letter" aria-hidden="true">A</span>
+          <h2 id="pop-title"><span class="visually-hidden">A안 </span>유쾌한 장난꾸러기</h2>
+        </header>
+        <section class="section">
+          <h3>로고</h3>
+          <div class="logo-pair">
+            <figure class="logo-tile">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#pop-logo"/></svg><span>첨벙콩</span></div>
+              <figcaption>밝은 바탕</figcaption>
+            </figure>
+            <figure class="logo-tile dark">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#pop-logo"/></svg><span>첨벙콩</span></div>
+              <figcaption>어두운 바탕</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="section">
+          <h3>이름의 뜻</h3>
+          <p>물웅덩이의 ‘첨벙’에 작은 발이 콩 내려앉는 소리를 붙였어요.</p>
+        </section>
+        <section class="section">
+          <h3>한 줄 약속</h3>
+          <p class="promise">비 왔다, 첨벙! 노랑 부츠 신고 가자!</p>
+        </section>
+        <section class="section">
+          <h3>색 띠</h3>
+          <dl class="swatches">
+            <div><dt><span class="chip" style="--chip: #FFDC45" aria-hidden="true"></span>바탕</dt><dd><code>#FFDC45</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #FFF0F8" aria-hidden="true"></span>면</dt><dd><code>#FFF0F8</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #171B3B" aria-hidden="true"></span>글자</dt><dd><code>#171B3B</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #F85B36" aria-hidden="true"></span>강조</dt><dd><code>#F85B36</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #AFE7FF" aria-hidden="true"></span>보조</dt><dd><code>#AFE7FF</code></dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>서체 견본</h3>
+          <dl class="type-list">
+            <div><dt>제목 · Black Han Sans</dt><dd class="title-specimen">빗길 산책</dd></div>
+            <div><dt>본문 · Noto Sans KR</dt><dd class="body-specimen">노란 부츠</dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>말투 견본</h3>
+          <dl class="voice">
+            <div><dt>상품 소개</dt><dd>앗, 비다! 물방울이 톡톡 맺히는 노란 부츠예요.</dd></div>
+            <div><dt>구매 버튼</dt><dd>노랑 부츠 찜하고 출동!</dd></div>
+            <div><dt>배송 안내</dt><dd>배송비? 0원이에요!</dd></div>
+            <div><dt>품절 안내</dt><dd>앗, 지금은 품절이에요!</dd></div>
+          </dl>
+        </section>
+        <section class="section preview">
+          <h3>첫 화면 미리보기</h3>
+          <div class="phone">
+            <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#pop-logo"/></svg><span>첨벙콩</span></div>
+            <div class="phone-photo"><img src="photos/01-main.png" alt="흰 바탕 위, 겉감에 물방울이 맺힌 노란 강아지 방수부츠 네 짝" width="1254" height="1254"></div>
+            <p class="phone-promise">비 왔다, 첨벙!<br>노랑 부츠 신고 가자!</p>
+            <p class="purchase-info">4개 세트 · 19,000원 · 무료배송</p>
+            <span class="purchase">노랑 부츠 찜하고 출동!</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>작은 로고 · 32px</h3>
+          <div class="tab-mark">
+            <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><use href="#pop-tab"/></svg>
+            <span>첨벙콩</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>어울리는 샘플 쇼핑몰</h3>
+          <p class="sample-title"><span class="sample-number">02</span>원색 팝 포스터</p>
+          <p class="sample-reason">노랑 바탕과 스티커가 ‘첨벙!’ 하는 큰 한마디를 살려요.</p>
+        </section>
+        <section class="section pick-sec">
+          <a class="pick-btn" href="https://runday.irumai.kr/261128/kit/brand/?fin=A#s4" target="_blank" rel="noopener">A안으로 정하기 →</a>
+        </section>
+      </article>
+      <article class="concept neighbor" aria-labelledby="neighbor-title">
+        <header class="concept-head">
+          <span class="concept-letter" aria-hidden="true">B</span>
+          <h2 id="neighbor-title"><span class="visually-hidden">B안 </span>다정한 이웃</h2>
+        </header>
+        <section class="section">
+          <h3>로고</h3>
+          <div class="logo-pair">
+            <figure class="logo-tile">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#neighbor-logo"/></svg><span>비곁</span></div>
+              <figcaption>밝은 바탕</figcaption>
+            </figure>
+            <figure class="logo-tile dark">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#neighbor-logo"/></svg><span>비곁</span></div>
+              <figcaption>어두운 바탕</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="section">
+          <h3>이름의 뜻</h3>
+          <p>‘비’와 ‘곁’을 붙여 비 오는 날에도 나란히 걷는 마음을 담았어요.</p>
+        </section>
+        <section class="section">
+          <h3>한 줄 약속</h3>
+          <p class="promise">비 오는 날도 곁에서 함께 걸어요.</p>
+        </section>
+        <section class="section">
+          <h3>색 띠</h3>
+          <dl class="swatches">
+            <div><dt><span class="chip" style="--chip: #FFF4E3" aria-hidden="true"></span>바탕</dt><dd><code>#FFF4E3</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #FFE5D4" aria-hidden="true"></span>면</dt><dd><code>#FFE5D4</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #4A2C24" aria-hidden="true"></span>글자</dt><dd><code>#4A2C24</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #F6A58F" aria-hidden="true"></span>강조</dt><dd><code>#F6A58F</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #F5DA94" aria-hidden="true"></span>보조</dt><dd><code>#F5DA94</code></dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>서체 견본</h3>
+          <dl class="type-list">
+            <div><dt>제목 · Gowun Dodum</dt><dd class="title-specimen">빗길 산책</dd></div>
+            <div><dt>본문 · Noto Sans KR</dt><dd class="body-specimen">노란 부츠</dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>말투 견본</h3>
+          <dl class="voice">
+            <div><dt>상품 소개</dt><dd>비가 오는데 아이가 현관에서 기다리나요? 산책길에 신길 노란 부츠를 준비했어요.</dd></div>
+            <div><dt>구매 버튼</dt><dd>산책 부츠 한 세트 담기</dd></div>
+            <div><dt>배송 안내</dt><dd>배송비 없이 보내드려요.</dd></div>
+            <div><dt>품절 안내</dt><dd>찾으셨군요. 지금은 품절이에요.</dd></div>
+          </dl>
+        </section>
+        <section class="section preview">
+          <h3>첫 화면 미리보기</h3>
+          <div class="phone">
+            <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#neighbor-logo"/></svg><span>비곁</span></div>
+            <div class="phone-photo"><img src="photos/01-main.png" alt="흰 바탕 위, 겉감에 물방울이 맺힌 노란 강아지 방수부츠 네 짝" width="1254" height="1254"></div>
+            <p class="phone-promise">비 오는 날도<br>곁에서 함께 걸어요.</p>
+            <p class="purchase-info">4개 세트 · 19,000원 · 무료배송</p>
+            <span class="purchase">산책 부츠 한 세트 담기</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>작은 로고 · 32px</h3>
+          <div class="tab-mark">
+            <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><use href="#neighbor-tab"/></svg>
+            <span>비곁</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>어울리는 샘플 쇼핑몰</h3>
+          <p class="sample-title"><span class="sample-number">03</span>소프트 미니멀</p>
+          <p class="sample-reason">살구빛 여백이 둥근 글자와 다정한 인사에 잘 어울려요.</p>
+        </section>
+        <section class="section pick-sec">
+          <a class="pick-btn" href="https://runday.irumai.kr/261128/kit/brand/?fin=B#s4" target="_blank" rel="noopener">B안으로 정하기 →</a>
+        </section>
+      </article>
+      <article class="concept retro" aria-labelledby="retro-title">
+        <header class="concept-head">
+          <span class="concept-letter" aria-hidden="true">C</span>
+          <h2 id="retro-title"><span class="visually-hidden">C안 </span>레트로 상회</h2>
+        </header>
+        <section class="section">
+          <h3>로고</h3>
+          <div class="logo-pair">
+            <figure class="logo-tile">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#retro-logo"/></svg><span>빗발상회</span></div>
+              <figcaption>밝은 바탕</figcaption>
+            </figure>
+            <figure class="logo-tile dark">
+              <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#retro-logo"/></svg><span>빗발상회</span></div>
+              <figcaption>어두운 바탕</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="section">
+          <h3>이름의 뜻</h3>
+          <p>빗길의 발걸음을 줄여 ‘빗발’, 동네 가게의 정겨움을 더해 ‘상회’라 붙였습니다.</p>
+        </section>
+        <section class="section">
+          <h3>한 줄 약속</h3>
+          <p class="promise">빗길엔 노란 부츠, 네 발엔 산책 채비.</p>
+        </section>
+        <section class="section">
+          <h3>색 띠</h3>
+          <dl class="swatches">
+            <div><dt><span class="chip" style="--chip: #F5E8C9" aria-hidden="true"></span>바탕</dt><dd><code>#F5E8C9</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #FFF7E7" aria-hidden="true"></span>면</dt><dd><code>#FFF7E7</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #174C49" aria-hidden="true"></span>글자</dt><dd><code>#174C49</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #A02C35" aria-hidden="true"></span>강조</dt><dd><code>#A02C35</code></dd></div>
+            <div><dt><span class="chip" style="--chip: #E5CFA5" aria-hidden="true"></span>보조</dt><dd><code>#E5CFA5</code></dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>서체 견본</h3>
+          <dl class="type-list">
+            <div><dt>제목 · Do Hyeon</dt><dd class="title-specimen">빗길 산책</dd></div>
+            <div><dt>본문 · Noto Sans KR</dt><dd class="body-specimen">노란 부츠</dd></div>
+          </dl>
+        </section>
+        <section class="section">
+          <h3>말투 견본</h3>
+          <dl class="voice">
+            <div><dt>상품 소개</dt><dd>노란 부츠 네 짝, 빗길 산책 채비. 검정 고무 밑창엔, 지그재그 홈.</dd></div>
+            <div><dt>구매 버튼</dt><dd>노란 부츠 네 짝, 장바구니에</dd></div>
+            <div><dt>배송 안내</dt><dd>한 세트부터, 배송비 없이.</dd></div>
+            <div><dt>품절 안내</dt><dd>노란 부츠, 지금은 품절입니다.</dd></div>
+          </dl>
+        </section>
+        <section class="section preview">
+          <h3>첫 화면 미리보기</h3>
+          <div class="phone">
+            <div class="wordmark"><svg class="outline" viewBox="0 0 128 52" aria-hidden="true"><use href="#retro-logo"/></svg><span>빗발상회</span></div>
+            <div class="phone-photo"><img src="photos/01-main.png" alt="흰 바탕 위, 겉감에 물방울이 맺힌 노란 강아지 방수부츠 네 짝" width="1254" height="1254"></div>
+            <p class="phone-promise">빗길엔 노란 부츠,<br>네 발엔 산책 채비.</p>
+            <p class="purchase-info">4개 세트 · 19,000원 · 무료배송</p>
+            <span class="purchase">노란 부츠 네 짝, 장바구니에</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>작은 로고 · 32px</h3>
+          <div class="tab-mark">
+            <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><use href="#retro-tab"/></svg>
+            <span>빗발상회</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>어울리는 샘플 쇼핑몰</h3>
+          <p class="sample-title"><span class="sample-number">01</span>약방 장부</p>
+          <p class="sample-reason">한지빛 바탕과 얇은 선이 이중 테두리의 옛 간판을 살려요.</p>
+        </section>
+        <section class="section pick-sec">
+          <a class="pick-btn" href="https://runday.irumai.kr/261128/kit/brand/?fin=C#s4" target="_blank" rel="noopener">C안으로 정하기 →</a>
+        </section>
+      </article>
+    </div>
+    <footer class="board-note">상품 이미지는 AI로 만든 데모입니다.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "yellow-rain-boots",
+    "name": "노란 강아지 방수부츠 4개 세트",
+    "description": "중국 왕쿼우공장에서 만든 노란 부츠 네 짝. 한 짝에 25g, 검정 밑창은 1cm 두께.",
+    "price": 19000,
+    "options": [
+      { "id": "yellow", "label": "옐로우 · 4개 세트", "stock": 10 }
+    ],
+    "cover": { "src": "/photos/01-main.webp", "alt": "물방울이 맺힌 노란 강아지 부츠 네 짝" },
+    "wearing": { "src": "/photos/02-wearing.webp", "alt": "노란 부츠를 신고 젖은 보도를 걷는 골든리트리버" },
+    "mood": { "src": "/photos/04-splash.webp", "alt": "노란 부츠를 신고 물이 튀는 길을 지나는 흰 푸들" },
+    "highlights": ["중국 왕쿼우공장 제조", "한 짝에 25g", "검정 밑창 두께 1cm"],
+    "features": [
+      { "title": "검정 밑창", "description": "검정 밑창은 1cm 두께입니다.", "photo": { "src": "/photos/03-sole.webp", "alt": "지그재그 홈과 발바닥 무늬가 있는 검정 밑창" } },
+      { "title": "은회색 스트랩", "description": "이미지에서 노란 겉감과 은회색 스트랩을 가까이 볼 수 있습니다.", "photo": { "src": "/photos/05-strap.webp", "alt": "빛이 닿아 반짝이는 은회색 스트랩" } }
+    ]
+  }
+]
