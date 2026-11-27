@@ -15,7 +15,7 @@
 ## 순서
 
 1. **가게 이름과 약속** — `lib/brand.ts`의 `name`, `promise`, `description`, `purchaseLabel`, `soldOut`.
-2. **상품과 사진** — `data/seed.json`을 사용자의 상품으로 바꾼다(`slug`는 영문 소문자와 `-`, `price`는 숫자, `options`마다 `id`·`label`·`stock`). 사용자의 `photos/` 사진을 `public/photos/`에 WebP(긴 변 1600px 안팎)로 넣고 `cover`·`wearing`·`mood`·`features[].photo`의 `src`와 `alt`를 맞춘다. 사진이 모자라면 같은 사진을 다시 쓰지 말고 그 칸을 줄인다. 예시 부츠 사진(`public/photos/0*.webp`, `photos/0*.png`)은 `_예시-빗발상회/` 폴더로 옮긴다.
+2. **상품과 사진** — `data/seed.json`을 사용자의 상품으로 바꾼다(`slug`는 영문 소문자와 `-`, `price`는 숫자, `options`마다 `id`·`label`·`stock`). 사용자의 `photos/` 사진을 `public/photos/`에 WebP(긴 변 1600px 안팎)로 넣고 `cover`·`wearing`·`mood`·`features[].photo`의 `src`와 `alt`를 맞춘다. 사진이 모자라면 같은 사진을 다시 쓰지 말고 그 칸을 줄인다. 예시 부츠 사진(`public/photos/0*.webp`, `photos/0*.png`)과 예시 설명(`photos/description.txt`)은 `_예시-빗발상회/` 폴더로 옮긴다.
 3. **대표 상품 슬러그** — 코드에 예시 슬러그 `yellow-rain-boots`가 직접 적혀 있다. `grep -rn "yellow-rain-boots\|isBoots\|bootsSlug\|boots" app components lib scripts data`로 찾아 새 대표 상품 슬러그로 바꾼다. 특히 `lib/chat.ts`, `lib/magazine.mjs`, `scripts/db-setup.mjs`, `components/long-product.tsx`, `components/purchase.tsx`, `app/(shop)/page.tsx`, `app/(shop)/products/[slug]/page.tsx`.
 4. **첫 화면** — `app/(shop)/page.tsx`의 모든 문구(머리말·이야기·특징·구성·질문)를 사용자의 브랜드 말투로 다시 쓴다.
 5. **긴 상세페이지** — `data/product-details.ts`를 사용자의 상품 이야기로 바꾼다. 근거가 없는 섹션은 비운다(빈 섹션은 화면에 나오지 않는다).
